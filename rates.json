@@ -1,10 +1,10 @@
 {
   "base": "USD",
-  "updated": "2026-12-04T23:48:09Z",
+  "updated": "2026-12-05T07:27:52Z",
   "source": "open.er-api.com",
   "rates": {
     "USD": 1,
-    "KRW": 1319.701788,
-    "CNY": 6.673478
+    "KRW": 1318.70809,
+    "CNY": 6.68063
   }
 }
